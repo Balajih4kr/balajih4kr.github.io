@@ -1,0 +1,153 @@
+
+
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://balajih4kr.github.io/</id>
+  <title>balajih4kr</title>
+  <subtitle>My work log and revision notes for CPTS exam prep, CTFs, HackerOne bug bounty, and Windows privilege escalation — explained in simple English by balajih4kr.</subtitle>
+  <updated>2026-12-17T23:29:34+05:30</updated>
+  <author>
+    <name>balajih4kr</name>
+    <uri>https://balajih4kr.github.io/</uri>
+  </author>
+  <link rel="self" type="application/atom+xml" href="https://balajih4kr.github.io/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="en"
+    href="https://balajih4kr.github.io/"/>
+  <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
+  <rights> © 2026 balajih4kr </rights>
+  <icon>/assets/img/favicons/favicon.ico</icon>
+  <logo>/assets/img/favicons/favicon-96x96.png</logo>
+
+
+  
+  <entry>
+    <title>Intro to Windows Privilege Escalation</title>
+    <link href="https://balajih4kr.github.io/intro-to-windows-priv/" rel="alternate" type="text/html" title="Intro to Windows Privilege Escalation" />
+    <published>2026-12-15T10:00:00+05:30</published>
+  
+    <updated>2026-12-15T10:00:00+05:30</updated>
+  
+    <id>https://balajih4kr.github.io/intro-to-windows-priv/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/intro-to-windows-priv/" />
+    <author>
+      <name>balajih4kr</name>
+    </author>
+
+  
+    
+    <category term="Windows" />
+    
+    <category term="Privilege Escalation" />
+    
+  
+
+  <summary>The fundamentals you need before hunting for privilege escalation on Windows — sessions, logon types, access tokens, integrity levels, and privileges.</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Windows Privilege Escalation — Full Course (9+ Hours)</title>
+    <link href="https://balajih4kr.github.io/windows-privesc/20-full-course/" rel="alternate" type="text/html" title="Windows Privilege Escalation — Full Course (9+ Hours)" />
+    <published>2025-01-02T10:00:00+05:30</published>
+  
+    <updated>2025-01-02T10:00:00+05:30</updated>
+  
+    <id>https://balajih4kr.github.io/windows-privesc/20-full-course/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/windows-privesc/20-full-course/" />
+    <author>
+      <name>balajih4kr</name>
+    </author>
+
+  
+    
+    <category term="Windows" />
+    
+    <category term="Privilege Escalation" />
+    
+  
+
+  <summary>The full 9+ hour Windows Privilege Escalation course by hexdump in one video, with a course map linking all 19 lessons and my notes for each section.</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>A Cheatsheet and A Methodology</title>
+    <link href="https://balajih4kr.github.io/windows-privesc/19-cheatsheet-methodology/" rel="alternate" type="text/html" title="A Cheatsheet and A Methodology" />
+    <published>2024-12-30T10:00:00+05:30</published>
+  
+    <updated>2024-12-30T10:00:00+05:30</updated>
+  
+    <id>https://balajih4kr.github.io/windows-privesc/19-cheatsheet-methodology/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/windows-privesc/19-cheatsheet-methodology/" />
+    <author>
+      <name>balajih4kr</name>
+    </author>
+
+  
+    
+    <category term="Windows" />
+    
+    <category term="Privilege Escalation" />
+    
+  
+
+  <summary>Episode 19: a complete Windows privilege escalation cheatsheet and a step-by-step methodology in simple English, plus how to prioritise findings and avoid common mistakes.</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>AMSI Bypass</title>
+    <link href="https://balajih4kr.github.io/windows-privesc/18-amsi-bypass/" rel="alternate" type="text/html" title="AMSI Bypass" />
+    <published>2024-12-23T10:00:00+05:30</published>
+  
+    <updated>2024-12-23T10:00:00+05:30</updated>
+  
+    <id>https://balajih4kr.github.io/windows-privesc/18-amsi-bypass/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/windows-privesc/18-amsi-bypass/" />
+    <author>
+      <name>balajih4kr</name>
+    </author>
+
+  
+    
+    <category term="Windows" />
+    
+    <category term="Privilege Escalation" />
+    
+  
+
+  <summary>Episode 18: understand antivirus basics in Windows, what the Antimalware Scan Interface (AMSI) does, and how AMSI bypass techniques work conceptually in a lab.</summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Useful Tools</title>
+    <link href="https://balajih4kr.github.io/windows-privesc/17-useful-tools/" rel="alternate" type="text/html" title="Useful Tools" />
+    <published>2024-12-21T10:00:00+05:30</published>
+  
+    <updated>2024-12-21T10:00:00+05:30</updated>
+  
+    <id>https://balajih4kr.github.io/windows-privesc/17-useful-tools/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/windows-privesc/17-useful-tools/" />
+    <author>
+      <name>balajih4kr</name>
+    </author>
+
+  
+    
+    <category term="Windows" />
+    
+    <category term="Privilege Escalation" />
+    
+  
+
+  <summary>Episode 17: a practical toolbox for Windows privilege escalation — file transfer, reverse shells, cross-compiling, enumeration scripts, hash dumping, Impacket, Responder, Chisel, Hashcat, and NetExec.</summary>
+
+  </entry>
+
+</feed>
+
+
