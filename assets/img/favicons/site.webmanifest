@@ -3,7 +3,7 @@
 {
   "name": "balajih4kr",
   "short_name": "balajih4kr",
-  "description": "My work log and revision notes for CPTS exam prep, CTFs, HackerOne bug bounty, and Windows privilege escalation — explained in simple English by balajih4kr.",
+  "description": "My work log and revision notes for CPTS exam prep, CTFs, HackerOne bug bounty, and Windows & Linux privilege escalation — explained in simple English by balajih4kr.",
   "icons": [
     {
       "src": "/assets/img/favicons/web-app-manifest-192x192.png",
