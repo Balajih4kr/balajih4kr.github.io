@@ -4,7 +4,7 @@
   <id>https://balajih4kr.github.io/</id>
   <title>balajih4kr</title>
   <subtitle>My work log and revision notes for CPTS exam prep, CTFs, HackerOne bug bounty, and Windows &amp; Linux privilege escalation — explained in simple English by balajih4kr.</subtitle>
-  <updated>2026-12-18T22:02:48+05:30</updated>
+  <updated>2026-12-19T22:24:26+05:30</updated>
   <author>
     <name>balajih4kr</name>
     <uri>https://balajih4kr.github.io/</uri>
@@ -20,131 +20,131 @@
 
   
   <entry>
-    <title>Linux Privilege Escalation — Cheatsheet and Methodology</title>
-    <link href="https://balajih4kr.github.io/linux-privesc/cheatsheet-methodology/" rel="alternate" type="text/html" title="Linux Privilege Escalation — Cheatsheet and Methodology" />
-    <published>2026-12-18T09:05:00+05:30</published>
+    <title>Attacking Common Services — CPTS Cheatsheet &amp; Methodology</title>
+    <link href="https://balajih4kr.github.io/cpts/attacking-common-services/" rel="alternate" type="text/html" title="Attacking Common Services — CPTS Cheatsheet &amp;amp; Methodology" />
+    <published>2026-12-19T14:00:00+05:30</published>
   
-    <updated>2026-12-18T09:05:00+05:30</updated>
+    <updated>2026-12-19T14:00:00+05:30</updated>
   
-    <id>https://balajih4kr.github.io/linux-privesc/cheatsheet-methodology/</id>
-    <content type="text/html" src="https://balajih4kr.github.io/linux-privesc/cheatsheet-methodology/" />
+    <id>https://balajih4kr.github.io/cpts/attacking-common-services/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/cpts/attacking-common-services/" />
     <author>
       <name>balajih4kr</name>
     </author>
 
   
     
-    <category term="Linux" />
+    <category term="CPTS" />
     
-    <category term="Privilege Escalation" />
+    <category term="Common Services" />
     
   
 
-  <summary>A bonus Linux privilege escalation cheatsheet and step-by-step methodology in simple English, covering enumeration, permissions, sudo, SUID, capabilities, cronjobs, local services, shells, password hashes, and kernel exploits.</summary>
+  <summary>CPTS methodology notes for attacking common services: FTP, SMB, MySQL and MSSQL databases, RDP, DNS, and email services (SMTP, POP3, Office 365).</summary>
 
   </entry>
 
   
   <entry>
-    <title>Intro to Linux Privilege Escalation</title>
-    <link href="https://balajih4kr.github.io/intro-to-linux-priv/" rel="alternate" type="text/html" title="Intro to Linux Privilege Escalation" />
-    <published>2026-12-18T09:00:00+05:30</published>
+    <title>Password Attacks — CPTS Cheatsheet &amp; Methodology</title>
+    <link href="https://balajih4kr.github.io/cpts/password-attacks/" rel="alternate" type="text/html" title="Password Attacks — CPTS Cheatsheet &amp;amp; Methodology" />
+    <published>2026-12-19T13:00:00+05:30</published>
   
-    <updated>2026-12-18T09:00:00+05:30</updated>
+    <updated>2026-12-19T13:00:00+05:30</updated>
   
-    <id>https://balajih4kr.github.io/intro-to-linux-priv/</id>
-    <content type="text/html" src="https://balajih4kr.github.io/intro-to-linux-priv/" />
+    <id>https://balajih4kr.github.io/cpts/password-attacks/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/cpts/password-attacks/" />
     <author>
       <name>balajih4kr</name>
     </author>
 
   
     
-    <category term="Linux" />
+    <category term="CPTS" />
     
-    <category term="Privilege Escalation" />
+    <category term="Password Attacks" />
     
   
 
-  <summary>The fundamentals you need before hunting for privilege escalation on Linux — users and permissions, SUID, sudo, capabilities, cronjobs, services, and enumeration.</summary>
+  <summary>CPTS methodology notes for password attacks: connecting to targets, custom wordlists, remote password attacks, Windows and Linux local credential hunting, hash cracking, and pivoting.</summary>
 
   </entry>
 
   
   <entry>
-    <title>Linux Kernel Exploitation</title>
-    <link href="https://balajih4kr.github.io/linux-privesc/14-kernel-exploitation/" rel="alternate" type="text/html" title="Linux Kernel Exploitation" />
-    <published>2026-12-17T10:13:00+05:30</published>
+    <title>Shells &amp; Payloads — CPTS Cheatsheet &amp; Methodology</title>
+    <link href="https://balajih4kr.github.io/cpts/shells-and-payloads/" rel="alternate" type="text/html" title="Shells &amp;amp; Payloads — CPTS Cheatsheet &amp;amp; Methodology" />
+    <published>2026-12-19T12:00:00+05:30</published>
   
-    <updated>2026-12-17T10:13:00+05:30</updated>
+    <updated>2026-12-19T12:00:00+05:30</updated>
   
-    <id>https://balajih4kr.github.io/linux-privesc/14-kernel-exploitation/</id>
-    <content type="text/html" src="https://balajih4kr.github.io/linux-privesc/14-kernel-exploitation/" />
+    <id>https://balajih4kr.github.io/cpts/shells-and-payloads/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/cpts/shells-and-payloads/" />
     <author>
       <name>balajih4kr</name>
     </author>
 
   
     
-    <category term="Linux" />
+    <category term="CPTS" />
     
-    <category term="Privilege Escalation" />
+    <category term="Shells" />
     
   
 
-  <summary>Episode 14: understand user space vs kernel space, enumerate the Linux kernel version, find public exploits with searchsploit, and walk through Dirty COW (CVE-2016-5195) in an authorized lab.</summary>
+  <summary>CPTS methodology notes for shells and payloads: netcat listeners, bind and reverse shells, PowerShell one-liners, msfvenom payloads, Metasploit modules, and interactive shell upgrades.</summary>
 
   </entry>
 
   
   <entry>
-    <title>Linux Binary Exploitation</title>
-    <link href="https://balajih4kr.github.io/linux-privesc/13-binary-exploitation/" rel="alternate" type="text/html" title="Linux Binary Exploitation" />
-    <published>2026-12-17T10:12:00+05:30</published>
+    <title>File Transfers — CPTS Cheatsheet &amp; Methodology</title>
+    <link href="https://balajih4kr.github.io/cpts/file-transfers/" rel="alternate" type="text/html" title="File Transfers — CPTS Cheatsheet &amp;amp; Methodology" />
+    <published>2026-12-19T11:00:00+05:30</published>
   
-    <updated>2026-12-17T10:12:00+05:30</updated>
+    <updated>2026-12-19T11:00:00+05:30</updated>
   
-    <id>https://balajih4kr.github.io/linux-privesc/13-binary-exploitation/</id>
-    <content type="text/html" src="https://balajih4kr.github.io/linux-privesc/13-binary-exploitation/" />
+    <id>https://balajih4kr.github.io/cpts/file-transfers/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/cpts/file-transfers/" />
     <author>
       <name>balajih4kr</name>
     </author>
 
   
     
-    <category term="Linux" />
+    <category term="CPTS" />
     
-    <category term="Privilege Escalation" />
+    <category term="File Transfers" />
     
   
 
-  <summary>Episode 13: understand stack-based buffer overflows, analyse a vulnerable C program with GDB, calculate the offset to the saved return address, and build a NOP sled plus shellcode payload in an authorized lab.</summary>
+  <summary>CPTS methodology notes for file transfers: downloading and uploading files on Linux and Windows with PowerShell, bitsadmin, certutil, wget, curl, PHP, and SCP.</summary>
 
   </entry>
 
   
   <entry>
-    <title>Local Service Exploitation</title>
-    <link href="https://balajih4kr.github.io/linux-privesc/12-local-services/" rel="alternate" type="text/html" title="Local Service Exploitation" />
-    <published>2026-12-17T10:11:00+05:30</published>
+    <title>Network Enumeration with Nmap — CPTS Cheatsheet &amp; Methodology</title>
+    <link href="https://balajih4kr.github.io/cpts/network-enumeration-nmap/" rel="alternate" type="text/html" title="Network Enumeration with Nmap — CPTS Cheatsheet &amp;amp; Methodology" />
+    <published>2026-12-19T10:00:00+05:30</published>
   
-    <updated>2026-12-17T10:11:00+05:30</updated>
+    <updated>2026-12-19T10:00:00+05:30</updated>
   
-    <id>https://balajih4kr.github.io/linux-privesc/12-local-services/</id>
-    <content type="text/html" src="https://balajih4kr.github.io/linux-privesc/12-local-services/" />
+    <id>https://balajih4kr.github.io/cpts/network-enumeration-nmap/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/cpts/network-enumeration-nmap/" />
     <author>
       <name>balajih4kr</name>
     </author>
 
   
     
-    <category term="Linux" />
+    <category term="CPTS" />
     
-    <category term="Privilege Escalation" />
+    <category term="Enumeration" />
     
   
 
-  <summary>Episode 12: learn what local services are, how to find services listening only on localhost, and how to reach them with SSH local and remote port forwarding in a lab.</summary>
+  <summary>CPTS methodology notes for network enumeration with Nmap: scanning options, output formats, performance tuning, practical workflows, NSE scripts by service, and default ports.</summary>
 
   </entry>
 
