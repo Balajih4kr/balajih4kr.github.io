@@ -4,7 +4,7 @@
   <id>https://balajih4kr.github.io/</id>
   <title>balajih4kr</title>
   <subtitle>My work log and revision notes for CPTS exam prep, CTFs, HackerOne bug bounty, and Windows &amp; Linux privilege escalation — explained in simple English by balajih4kr.</subtitle>
-  <updated>2026-12-19T22:24:26+05:30</updated>
+  <updated>2026-12-20T18:18:48+05:30</updated>
   <author>
     <name>balajih4kr</name>
     <uri>https://balajih4kr.github.io/</uri>
@@ -17,6 +17,32 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>SMB Is Not About Brute Force, Not About Null Sessions</title>
+    <link href="https://balajih4kr.github.io/cpts/smb-forced-auth-ntlm-relay/" rel="alternate" type="text/html" title="SMB Is Not About Brute Force, Not About Null Sessions" />
+    <published>2026-12-20T10:00:00+05:30</published>
+  
+    <updated>2026-12-20T10:00:00+05:30</updated>
+  
+    <id>https://balajih4kr.github.io/cpts/smb-forced-auth-ntlm-relay/</id>
+    <content type="text/html" src="https://balajih4kr.github.io/cpts/smb-forced-auth-ntlm-relay/" />
+    <author>
+      <name>balajih4kr</name>
+    </author>
+
+  
+    
+    <category term="CPTS" />
+    
+    <category term="SMB" />
+    
+  
+
+  <summary>Forced authentication and NTLM relay explained end to end: how Windows leaks NetNTLM hashes through LLMNR, NBT-NS and mDNS, how to capture them with Responder, crack them with Hashcat, relay them with ntlmrelayx, and the enumeration checklist that tells you when the attack is actually possible.</summary>
+
+  </entry>
 
   
   <entry>
@@ -119,32 +145,6 @@
   
 
   <summary>CPTS methodology notes for file transfers: downloading and uploading files on Linux and Windows with PowerShell, bitsadmin, certutil, wget, curl, PHP, and SCP.</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Network Enumeration with Nmap — CPTS Cheatsheet &amp; Methodology</title>
-    <link href="https://balajih4kr.github.io/cpts/network-enumeration-nmap/" rel="alternate" type="text/html" title="Network Enumeration with Nmap — CPTS Cheatsheet &amp;amp; Methodology" />
-    <published>2026-12-19T10:00:00+05:30</published>
-  
-    <updated>2026-12-19T10:00:00+05:30</updated>
-  
-    <id>https://balajih4kr.github.io/cpts/network-enumeration-nmap/</id>
-    <content type="text/html" src="https://balajih4kr.github.io/cpts/network-enumeration-nmap/" />
-    <author>
-      <name>balajih4kr</name>
-    </author>
-
-  
-    
-    <category term="CPTS" />
-    
-    <category term="Enumeration" />
-    
-  
-
-  <summary>CPTS methodology notes for network enumeration with Nmap: scanning options, output formats, performance tuning, practical workflows, NSE scripts by service, and default ports.</summary>
 
   </entry>
 
