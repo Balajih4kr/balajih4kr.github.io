@@ -523,6 +523,146 @@
 
 
 
+  
+  
+
+  
+    
+      
+      
+    
+
+    
+    
+
+    
+
+    
+    
+
+    
+    
+    
+
+    
+      
+
+      
+      
+      
+
+      
+    
+      
+
+      
+      
+      
+
+      
+    
+
+    <!-- take out classes -->
+    
+
+    
+
+    
+    
+
+    
+
+    
+      
+    
+
+    <!-- lazy-load images -->
+    
+
+    
+      <!-- make sure the `<img>` is wrapped by `<a>` -->
+      
+
+      
+        <!-- create the image wrapper -->
+        
+
+        
+        
+      
+    
+
+    <!-- combine -->
+    
+  
+    
+
+    
+    
+
+    
+
+    
+    
+
+    
+    
+    
+
+    
+      
+
+      
+      
+      
+
+      
+    
+      
+
+      
+      
+      
+
+      
+    
+
+    <!-- take out classes -->
+    
+
+    
+
+    
+    
+
+    
+
+    
+      
+    
+
+    <!-- lazy-load images -->
+    
+
+    
+      <!-- make sure the `<img>` is wrapped by `<a>` -->
+      
+
+      
+        <!-- create the image wrapper -->
+        
+
+        
+        
+      
+    
+
+    <!-- combine -->
+    
+  
+
+  
+
 
 <!-- Add header for code snippets -->
 
@@ -1203,9 +1343,9 @@
   class="readtime"
   data-bs-toggle="tooltip"
   data-bs-placement="bottom"
-  title="5352 words"
+  title="5403 words"
 >
-  <em>29 min</em> read</span>
+  <em>30 min</em> read</span>
 
         </div>
       </div>
@@ -1305,6 +1445,9 @@ target.</li>
 <p>The rest of this post is the detail behind those five lines, plus the
 enumeration methodology I use to decide whether the attack is possible before
 wasting time on it.</p>
+
+<p><a href="/assets/img/cpts/forced-auth-flow.png" class="popup img-link shimmer"><img src="/assets/img/cpts/forced-auth-flow.png" alt="Forced authentication and NTLM relay flow: the victim opens a mistyped share, Responder poisons LLMNR/NBT-NS/mDNS and captures the NetNTLM hash, then the attacker either cracks it or relays it" loading="lazy"></a>
+<em>Figure 1 — Forced authentication end to end: a failed name lookup becomes a NetNTLM hash, and then either an offline crack or a live relay.</em></p>
 
 <h2 id="how-windows-resolves-a-share-name"><span class="me-2">How Windows resolves a share name</span><a href="#how-windows-resolves-a-share-name" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 
@@ -1988,6 +2131,9 @@ Go back to cracking or find a different target.</p>
 in your relay target list. Relay to member servers and workstations, or relay
 HTTP authentication to LDAP/ADCS instead.</p>
 </blockquote>
+
+<p><a href="/assets/img/cpts/ntlm-relay-targets.png" class="popup img-link shimmer"><img src="/assets/img/cpts/ntlm-relay-targets.png" alt="NTLM relay targets at a glance: SMB to SMB, HTTP to LDAP, HTTP to ADCS ESC8, SMB to MSSQL, and mitm6 to LDAP or ADCS, with the requirement and result for each" loading="lazy"></a>
+<em>Figure 2 — Relay targets at a glance: the incoming protocol, the target, the setting that must be missing, and what the relay gives you.</em></p>
 
 <h3 id="step-1-find-relay-targets"><span class="me-2">Step 1: find relay targets</span><a href="#step-1-find-relay-targets" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h3>
 
