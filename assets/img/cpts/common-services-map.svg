@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="800" viewBox="0 0 1500 800" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="arr2" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="1500" height="800" rx="24" fill="#0b1220"/>
+  <text x="56" y="58" fill="#f8fafc" font-size="34" font-weight="700">Common services at a glance — ports, protocols and tools</text>
+  <text x="56" y="92" fill="#94a3b8" font-size="19">Know the default port, the client tools, and the one question that unlocks each service.</text>
+
+  <!-- Row 1 -->
+  <g>
+    <rect x="48" y="126" width="330" height="206" rx="14" fill="#111c33" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="70" y="162" fill="#5eead4" font-size="23" font-weight="700">SMB</text>
+    <rect x="238" y="140" width="120" height="28" rx="14" fill="#0b1220" stroke="#2dd4bf"/>
+    <text x="298" y="159" text-anchor="middle" fill="#5eead4" font-size="14" font-family="DejaVu Sans Mono, monospace">445 / 139</text>
+    <text x="70" y="194" fill="#e2e8f0" font-size="14">File shares, printers, MSRPC named pipes.</text>
+    <text x="70" y="220" fill="#94a3b8" font-size="14">Null sessions · spraying · PsExec · SAM</text>
+    <text x="70" y="246" fill="#94a3b8" font-size="14">Pass-the-Hash · Responder / relay</text>
+    <line x1="70" y1="264" x2="356" y2="264" stroke="#334155"/>
+    <text x="70" y="291" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">smbclient · smbmap · rpcclient</text>
+    <text x="70" y="313" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">enum4linux-ng · NetExec · Impacket</text>
+  </g>
+
+  <g>
+    <rect x="402" y="126" width="330" height="206" rx="14" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+    <text x="424" y="162" fill="#7dd3fc" font-size="23" font-weight="700">FTP</text>
+    <rect x="592" y="140" width="120" height="28" rx="14" fill="#0b1220" stroke="#38bdf8"/>
+    <text x="652" y="159" text-anchor="middle" fill="#7dd3fc" font-size="14" font-family="DejaVu Sans Mono, monospace">TCP 21</text>
+    <text x="424" y="194" fill="#e2e8f0" font-size="14">File transfer with a command channel.</text>
+    <text x="424" y="220" fill="#94a3b8" font-size="14">Anonymous login · weak creds</text>
+    <text x="424" y="246" fill="#94a3b8" font-size="14">Brute force · FTP bounce · CoreFTP</text>
+    <line x1="424" y1="264" x2="710" y2="264" stroke="#334155"/>
+    <text x="424" y="291" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">ftp · nc · medusa · hydra · nmap</text>
+    <text x="424" y="313" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">curl (CoreFTP HTTP PUT)</text>
+  </g>
+
+  <g>
+    <rect x="756" y="126" width="330" height="206" rx="14" fill="#111c33" stroke="#facc15" stroke-width="2"/>
+    <text x="778" y="162" fill="#fde047" font-size="23" font-weight="700">MySQL</text>
+    <rect x="946" y="140" width="120" height="28" rx="14" fill="#0b1220" stroke="#facc15"/>
+    <text x="1006" y="159" text-anchor="middle" fill="#fde047" font-size="14" font-family="DejaVu Sans Mono, monospace">TCP 3306</text>
+    <text x="778" y="194" fill="#e2e8f0" font-size="14">Open-source relational database.</text>
+    <text x="778" y="220" fill="#94a3b8" font-size="14">SHOW DATABASES / TABLES / SELECT</text>
+    <text x="778" y="246" fill="#94a3b8" font-size="14">INTO OUTFILE · LOAD_FILE · UDF</text>
+    <line x1="778" y1="264" x2="1064" y2="264" stroke="#334155"/>
+    <text x="778" y="291" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">mysql · dbeaver · mycli</text>
+    <text x="778" y="313" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">secure_file_priv check</text>
+  </g>
+
+  <g>
+    <rect x="1110" y="126" width="342" height="206" rx="14" fill="#111c33" stroke="#f472b6" stroke-width="2"/>
+    <text x="1132" y="162" fill="#f9a8d4" font-size="23" font-weight="700">MSSQL</text>
+    <rect x="1286" y="140" width="144" height="28" rx="14" fill="#0b1220" stroke="#f472b6"/>
+    <text x="1358" y="159" text-anchor="middle" fill="#f9a8d4" font-size="13" font-family="DejaVu Sans Mono, monospace">1433 · 1434 UDP</text>
+    <text x="1132" y="194" fill="#e2e8f0" font-size="14">Microsoft SQL Server (hidden: 2433).</text>
+    <text x="1132" y="220" fill="#94a3b8" font-size="14">xp_cmdshell · xp_dirtree hash theft</text>
+    <text x="1132" y="246" fill="#94a3b8" font-size="14">IMPERSONATE · linked servers</text>
+    <line x1="1132" y1="264" x2="1430" y2="264" stroke="#334155"/>
+    <text x="1132" y="291" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">sqlcmd · sqsh · mssqlclient.py</text>
+    <text x="1132" y="313" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">dbeaver</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g>
+    <rect x="48" y="356" width="330" height="206" rx="14" fill="#111c33" stroke="#a78bfa" stroke-width="2"/>
+    <text x="70" y="392" fill="#c4b5fd" font-size="23" font-weight="700">RDP</text>
+    <rect x="238" y="370" width="120" height="28" rx="14" fill="#0b1220" stroke="#a78bfa"/>
+    <text x="298" y="389" text-anchor="middle" fill="#c4b5fd" font-size="14" font-family="DejaVu Sans Mono, monospace">TCP 3389</text>
+    <text x="70" y="424" fill="#e2e8f0" font-size="14">Remote graphical desktop.</text>
+    <text x="70" y="450" fill="#94a3b8" font-size="14">Password spraying · session hijack</text>
+    <text x="70" y="476" fill="#94a3b8" font-size="14">Pass-the-Hash (Restricted Admin)</text>
+    <line x1="70" y1="494" x2="356" y2="494" stroke="#334155"/>
+    <text x="70" y="521" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">rdesktop · xfreerdp</text>
+    <text x="70" y="543" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">crowbar · hydra · tscon</text>
+  </g>
+
+  <g>
+    <rect x="402" y="356" width="330" height="206" rx="14" fill="#111c33" stroke="#34d399" stroke-width="2"/>
+    <text x="424" y="392" fill="#6ee7b7" font-size="23" font-weight="700">DNS</text>
+    <rect x="592" y="370" width="120" height="28" rx="14" fill="#0b1220" stroke="#34d399"/>
+    <text x="652" y="389" text-anchor="middle" fill="#6ee7b7" font-size="14" font-family="DejaVu Sans Mono, monospace">UDP/TCP 53</text>
+    <text x="424" y="424" fill="#e2e8f0" font-size="14">Domain names → IP addresses.</text>
+    <text x="424" y="450" fill="#94a3b8" font-size="14">AXFR zone transfer · subdomains</text>
+    <text x="424" y="476" fill="#94a3b8" font-size="14">Subdomain takeover · spoofing</text>
+    <line x1="424" y1="494" x2="710" y2="494" stroke="#334155"/>
+    <text x="424" y="521" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">dig · host · fierce</text>
+    <text x="424" y="543" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">subfinder · subbrute · ettercap</text>
+  </g>
+
+  <g>
+    <rect x="756" y="356" width="330" height="206" rx="14" fill="#111c33" stroke="#fb923c" stroke-width="2"/>
+    <text x="778" y="392" fill="#fdba74" font-size="23" font-weight="700">Email</text>
+    <rect x="890" y="370" width="176" height="28" rx="14" fill="#0b1220" stroke="#fb923c"/>
+    <text x="978" y="389" text-anchor="middle" fill="#fdba74" font-size="12" font-family="DejaVu Sans Mono, monospace">SMTP · IMAP · POP3</text>
+    <text x="778" y="424" fill="#e2e8f0" font-size="14">SMTP 25 · 465 · 587  |  IMAP 143 · 993</text>
+    <text x="778" y="450" fill="#94a3b8" font-size="14">POP3 110 · 995  |  MX record lookup</text>
+    <text x="778" y="476" fill="#94a3b8" font-size="14">User enum · spray · open relay</text>
+    <line x1="778" y1="494" x2="1064" y2="494" stroke="#334155"/>
+    <text x="778" y="521" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">telnet · swaks · smtp-user-enum</text>
+    <text x="778" y="543" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">o365spray · hydra · MailSniper</text>
+  </g>
+
+  <g>
+    <rect x="1110" y="356" width="342" height="206" rx="14" fill="#111c33" stroke="#94a3b8" stroke-width="2"/>
+    <text x="1132" y="392" fill="#e2e8f0" font-size="22" font-weight="700">Other shares</text>
+    <rect x="1286" y="370" width="144" height="28" rx="14" fill="#0b1220" stroke="#94a3b8"/>
+    <text x="1358" y="389" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="DejaVu Sans Mono, monospace">69 · 2049 · 22</text>
+    <text x="1132" y="424" fill="#e2e8f0" font-size="14">TFTP UDP 69 · NFS 2049 · SFTP 22</text>
+    <text x="1132" y="450" fill="#94a3b8" font-size="14">Often forgotten and under-monitored.</text>
+    <text x="1132" y="476" fill="#94a3b8" font-size="14">Mount it, then hunt with find / grep.</text>
+    <line x1="1132" y1="494" x2="1430" y2="494" stroke="#334155"/>
+    <text x="1132" y="521" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">tftp · showmount · mount</text>
+    <text x="1132" y="543" fill="#cbd5e1" font-size="13" font-family="DejaVu Sans Mono, monospace">sftp · scp · smbclient</text>
+  </g>
+
+  <!-- Workflow band -->
+  <rect x="48" y="602" width="1404" height="150" rx="16" fill="#111c33" stroke="#334155"/>
+  <text x="72" y="638" fill="#f8fafc" font-size="20" font-weight="700">The loop that works on every service</text>
+
+  <rect x="72" y="660" width="300" height="68" rx="10" fill="#0b1220" stroke="#2dd4bf"/>
+  <text x="88" y="688" fill="#5eead4" font-size="17" font-weight="700">1 · Enumerate</text>
+  <text x="88" y="712" fill="#e2e8f0" font-size="14">Nmap -sC -sV, banners, shares, names</text>
+
+  <rect x="398" y="660" width="300" height="68" rx="10" fill="#0b1220" stroke="#38bdf8"/>
+  <text x="414" y="688" fill="#7dd3fc" font-size="17" font-weight="700">2 · Access</text>
+  <text x="414" y="712" fill="#e2e8f0" font-size="14">Anonymous, default or weak creds</text>
+
+  <rect x="724" y="660" width="300" height="68" rx="10" fill="#0b1220" stroke="#facc15"/>
+  <text x="740" y="688" fill="#fde047" font-size="17" font-weight="700">3 · Abuse</text>
+  <text x="740" y="712" fill="#e2e8f0" font-size="14">Read, write, execute, impersonate</text>
+
+  <rect x="1050" y="660" width="378" height="68" rx="10" fill="#0b1220" stroke="#f472b6"/>
+  <text x="1066" y="688" fill="#f9a8d4" font-size="17" font-weight="700">4 · Pivot &amp; document</text>
+  <text x="1066" y="712" fill="#e2e8f0" font-size="14">Hashes, creds, new hosts, screenshots</text>
+</svg>

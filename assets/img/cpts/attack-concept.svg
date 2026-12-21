@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="780" viewBox="0 0 1500 780" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#2dd4bf"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="780" rx="24" fill="#0b1220"/>
+  <text x="56" y="60" fill="#f8fafc" font-size="34" font-weight="700">The Concept of Attacks — one pattern for every service</text>
+  <text x="56" y="94" fill="#94a3b8" font-size="19">Every vulnerability follows the same four questions. Fill them in and you can explain any CVE or service misconfiguration.</text>
+
+  <!-- Card 1 -->
+  <g filter="url(#shadow)">
+    <rect x="48" y="130" width="321" height="356" rx="16" fill="#111c33" stroke="#2dd4bf" stroke-width="2"/>
+  </g>
+  <circle cx="88" cy="174" r="20" fill="#2dd4bf"/>
+  <text x="88" y="181" text-anchor="middle" fill="#06221f" font-size="20" font-weight="700">1</text>
+  <text x="122" y="181" fill="#5eead4" font-size="24" font-weight="700">SOURCE</text>
+  <text x="72" y="222" fill="#cbd5e1" font-size="15">Where attacker data enters</text>
+  <text x="72" y="252" fill="#e2e8f0" font-size="15">• User input (forms, headers, files)</text>
+  <text x="72" y="280" fill="#e2e8f0" font-size="15">• Code / API parameters</text>
+  <text x="72" y="308" fill="#e2e8f0" font-size="15">• Libraries &amp; imported modules</text>
+  <text x="72" y="336" fill="#e2e8f0" font-size="15">• Configuration values</text>
+  <rect x="72" y="388" width="273" height="74" rx="10" fill="#0b1220" stroke="#334155"/>
+  <text x="88" y="418" fill="#facc15" font-size="16" font-weight="700">ASK</text>
+  <text x="88" y="444" fill="#e2e8f0" font-size="15">What exactly can I control?</text>
+
+  <!-- Card 2 -->
+  <g filter="url(#shadow)">
+    <rect x="409" y="130" width="321" height="356" rx="16" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <circle cx="449" cy="174" r="20" fill="#38bdf8"/>
+  <text x="449" y="181" text-anchor="middle" fill="#06263a" font-size="20" font-weight="700">2</text>
+  <text x="483" y="181" fill="#7dd3fc" font-size="24" font-weight="700">PROCESS</text>
+  <text x="433" y="222" fill="#cbd5e1" font-size="15">What the service does with it</text>
+  <text x="433" y="252" fill="#e2e8f0" font-size="15">• PID / running service</text>
+  <text x="433" y="280" fill="#e2e8f0" font-size="15">• Input parsing and checks</text>
+  <text x="433" y="308" fill="#e2e8f0" font-size="15">• Data processing and loops</text>
+  <text x="433" y="336" fill="#e2e8f0" font-size="15">• Variables and logging</text>
+  <rect x="433" y="388" width="273" height="74" rx="10" fill="#0b1220" stroke="#334155"/>
+  <text x="449" y="418" fill="#facc15" font-size="16" font-weight="700">ASK</text>
+  <text x="449" y="444" fill="#e2e8f0" font-size="15">Where is the input trusted?</text>
+
+  <!-- Card 3 -->
+  <g filter="url(#shadow)">
+    <rect x="770" y="130" width="321" height="356" rx="16" fill="#111c33" stroke="#facc15" stroke-width="2"/>
+  </g>
+  <circle cx="810" cy="174" r="20" fill="#facc15"/>
+  <text x="810" y="181" text-anchor="middle" fill="#2a2000" font-size="20" font-weight="700">3</text>
+  <text x="844" y="181" fill="#fde047" font-size="24" font-weight="700">PRIVILEGES</text>
+  <text x="794" y="222" fill="#cbd5e1" font-size="15">What rights the process holds</text>
+  <text x="794" y="252" fill="#e2e8f0" font-size="15">• System (SYSTEM / root)</text>
+  <text x="794" y="280" fill="#e2e8f0" font-size="15">• Users &amp; service accounts</text>
+  <text x="794" y="308" fill="#e2e8f0" font-size="15">• Groups</text>
+  <text x="794" y="336" fill="#e2e8f0" font-size="15">• Policies &amp; application rules</text>
+  <rect x="794" y="388" width="273" height="74" rx="10" fill="#0b1220" stroke="#334155"/>
+  <text x="810" y="418" fill="#facc15" font-size="16" font-weight="700">ASK</text>
+  <text x="810" y="444" fill="#e2e8f0" font-size="15">What can this process do?</text>
+
+  <!-- Card 4 -->
+  <g filter="url(#shadow)">
+    <rect x="1131" y="130" width="321" height="356" rx="16" fill="#111c33" stroke="#f472b6" stroke-width="2"/>
+  </g>
+  <circle cx="1171" cy="174" r="20" fill="#f472b6"/>
+  <text x="1171" y="181" text-anchor="middle" fill="#2d0a1b" font-size="20" font-weight="700">4</text>
+  <text x="1205" y="181" fill="#f9a8d4" font-size="24" font-weight="700">DESTINATION</text>
+  <text x="1155" y="222" fill="#cbd5e1" font-size="15">Where the result lands</text>
+  <text x="1155" y="252" fill="#e2e8f0" font-size="15">• Local: files, registry, DB</text>
+  <text x="1155" y="280" fill="#e2e8f0" font-size="15">• Local: another process</text>
+  <text x="1155" y="308" fill="#e2e8f0" font-size="15">• Network: remote host / service</text>
+  <text x="1155" y="336" fill="#e2e8f0" font-size="15">• Network: route / traffic path</text>
+  <rect x="1155" y="388" width="273" height="74" rx="10" fill="#0b1220" stroke="#334155"/>
+  <text x="1171" y="418" fill="#facc15" font-size="16" font-weight="700">ASK</text>
+  <text x="1171" y="444" fill="#e2e8f0" font-size="15">What do I gain from it?</text>
+
+  <!-- Arrows -->
+  <line x1="372" y1="308" x2="402" y2="308" stroke="#2dd4bf" stroke-width="4" marker-end="url(#arr)"/>
+  <line x1="733" y1="308" x2="763" y2="308" stroke="#2dd4bf" stroke-width="4" marker-end="url(#arr)"/>
+  <line x1="1094" y1="308" x2="1124" y2="308" stroke="#2dd4bf" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- Worked example -->
+  <rect x="48" y="524" width="1404" height="216" rx="16" fill="#111c33" stroke="#334155"/>
+  <text x="72" y="562" fill="#5eead4" font-size="22" font-weight="700">Worked example — Log4j (CVE-2021-44228)</text>
+  <text x="72" y="592" fill="#94a3b8" font-size="16">The same four boxes explain an RCE in a Java logging library.</text>
+
+  <rect x="72" y="612" width="310" height="104" rx="10" fill="#0b1220" stroke="#2dd4bf"/>
+  <text x="88" y="640" fill="#5eead4" font-size="16" font-weight="700">1 · SOURCE</text>
+  <text x="88" y="666" fill="#e2e8f0" font-size="14">Attacker sends ${jndi:ldap://…}</text>
+  <text x="88" y="690" fill="#e2e8f0" font-size="14">inside the HTTP User-Agent header.</text>
+
+  <rect x="402" y="612" width="310" height="104" rx="10" fill="#0b1220" stroke="#38bdf8"/>
+  <text x="418" y="640" fill="#7dd3fc" font-size="16" font-weight="700">2 · PROCESS</text>
+  <text x="418" y="666" fill="#e2e8f0" font-size="14">Log4j treats the header as a log</text>
+  <text x="418" y="690" fill="#e2e8f0" font-size="14">message and evaluates the JNDI lookup.</text>
+
+  <rect x="732" y="612" width="310" height="104" rx="10" fill="#0b1220" stroke="#facc15"/>
+  <text x="748" y="640" fill="#fde047" font-size="16" font-weight="700">3 · PRIVILEGES</text>
+  <text x="748" y="666" fill="#e2e8f0" font-size="14">Logging runs inside the application,</text>
+  <text x="748" y="690" fill="#e2e8f0" font-size="14">often with admin / root rights.</text>
+
+  <rect x="1062" y="612" width="366" height="104" rx="10" fill="#0b1220" stroke="#f472b6"/>
+  <text x="1078" y="640" fill="#f9a8d4" font-size="16" font-weight="700">4 · DESTINATION</text>
+  <text x="1078" y="666" fill="#e2e8f0" font-size="14">JNDI contacts the attacker's LDAP server,</text>
+  <text x="1078" y="690" fill="#e2e8f0" font-size="14">loads a Java class → code runs on target.</text>
+
+  <text x="72" y="736" fill="#94a3b8" font-size="15">Cycle 2: the downloaded class becomes the new <tspan fill="#5eead4">Source</tspan> → the process loads it → same <tspan fill="#fde047">Privileges</tspan> → reverse shell to the attacker.</text>
+</svg>
